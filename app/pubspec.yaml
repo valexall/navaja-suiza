@@ -1,0 +1,60 @@
+name: converter_tools
+description: Multi-tool desktop application for video, audio, PDF and file conversion.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Design
+  google_fonts: ^8.0.0
+  
+  # File handling
+  file_picker: ^10.0.0
+  path: any
+  path_provider: ^2.1.0
+  
+  # Video/Audio processing
+  ffmpeg_kit_flutter: ^6.0.3
+  
+  # PDF processing
+  pdf: ^3.11.0
+  printing: ^5.14.0
+  
+  # Image compression
+  image: any
+  
+  # HTTP requests
+  http: ^1.6.0
+  
+  # State management
+  provider: ^6.1.0
+  
+  # Notifications
+  flutter_local_notifications: ^20.0.0
+  
+  # Window management
+  window_manager: ^0.4.3
+  
+  # Utils
+  intl: ^0.20.0
+  mime: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Assets commented out - add if needed
+  # assets:
+  #   - assets/icons/
+  #   - assets/images/

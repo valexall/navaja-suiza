@@ -1,0 +1,227 @@
+# ============================================
+# ARCHIVOS CONFIDENCIALES Y SECRETOS
+# ============================================
+.env
+.env.*
+.envrc
+*.env
+*.env.*
+!.env.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*.jks
+**/*.keystore
+**/*.pfx
+*.cer
+*.csr
+
+# Claves de API y configuración sensible
+**/secrets.json
+**/config/secrets.yaml
+**/firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+firebase_app_id_file.json
+
+# Credenciales de base de datos
+**/*.sql
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# ============================================
+# FLUTTER / DART
+# ============================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_export_environment.sh
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.stackdump
+
+# Archivos generados
+*.g.dart
+*.freezed.dart
+*.gr.dart
+**/generated_plugin_registrant.dart
+lib/generated/
+coverage/
+
+# ============================================
+# ANDROID
+# ============================================
+**/android/.gradle/
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/.idea/
+**/android/gradle/
+**/android/*.iml
+**/android/*.class
+**/android/key.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/app/*.apk
+**/android/app/*.ap_
+**/android/app/google-services.json
+
+# ============================================
+# iOS / macOS
+# ============================================
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/App.framework/
+**/ios/Flutter/App.framework.dSYM/
+**/ios/.generated/
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GoogleService-Info.plist
+
+**/macos/Pods/
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# ============================================
+# LINUX
+# ============================================
+**/linux/flutter/ephemeral/
+**/linux/flutter/generated_plugin_registrant.cc
+**/linux/flutter/generated_plugin_registrant.h
+
+# ============================================
+# WINDOWS
+# ============================================
+**/windows/flutter/ephemeral/
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/flutter/generated_plugins.cmake
+**/windows/.vs/
+**/windows/CMakeFiles/
+**/windows/CMakeCache.txt
+**/windows/cmake_install.cmake
+**/windows/x64/
+**/windows/x86/
+**/windows/Debug/
+**/windows/Release/
+**/windows/*.sln
+**/windows/*.vcxproj
+**/windows/*.vcxproj.filters
+**/windows/*.vcxproj.user
+**/windows/install_manifest.txt
+**/windows/runner/Runner.res
+
+# ============================================
+# WEB
+# ============================================
+**/web/.dart_tool/
+**/web/build/
+
+# ============================================
+# IDEs Y EDITORES
+# ============================================
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.iml
+*.iws
+*.ipr
+.fleet/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+nbproject/
+
+# ============================================
+# SISTEMA OPERATIVO
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+._*
+Icon?
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Linux
+.directory
+.fuse_hidden*
+.nfs*
+
+# ============================================
+# ARCHIVOS TEMPORALES Y LOGS
+# ============================================
+*.log
+*.pid
+*.pid.lock
+*.tmp
+*.temp
+*.bak
+*.cache
+.cache/
+logs/
+*.log.*
+
+# ============================================
+# HERRAMIENTAS DE DESARROLLO
+# ============================================
+node_modules/
+.next/
+.turbo/
+.parcel-cache/
+.vercel/
+.netlify/
+dist/
+out/
+
+# Testing
+coverage/
+test/coverage/
+*.lcov
+.test_coverage/
+
+# Documentación generada
+doc/api/
+.dartdoc/
+
+# Otros
+.fvm/
+.vscode-test/
